@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/beauty-parlor-react/static/css/main.d0ea4751.chunk.css",
+    "main.js": "/beauty-parlor-react/static/js/main.67ca083c.chunk.js",
+    "main.js.map": "/beauty-parlor-react/static/js/main.67ca083c.chunk.js.map",
+    "runtime-main.js": "/beauty-parlor-react/static/js/runtime-main.6934ff88.js",
+    "runtime-main.js.map": "/beauty-parlor-react/static/js/runtime-main.6934ff88.js.map",
+    "static/js/2.ec1aa81e.chunk.js": "/beauty-parlor-react/static/js/2.ec1aa81e.chunk.js",
+    "static/js/2.ec1aa81e.chunk.js.map": "/beauty-parlor-react/static/js/2.ec1aa81e.chunk.js.map",
+    "index.html": "/beauty-parlor-react/index.html",
+    "static/css/main.d0ea4751.chunk.css.map": "/beauty-parlor-react/static/css/main.d0ea4751.chunk.css.map",
+    "static/js/2.ec1aa81e.chunk.js.LICENSE.txt": "/beauty-parlor-react/static/js/2.ec1aa81e.chunk.js.LICENSE.txt",
+    "static/media/index.css": "/beauty-parlor-react/static/media/background1.af929969.png"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.6934ff88.js",
+    "static/js/2.ec1aa81e.chunk.js",
+    "static/css/main.d0ea4751.chunk.css",
+    "static/js/main.67ca083c.chunk.js"
+  ]
+}

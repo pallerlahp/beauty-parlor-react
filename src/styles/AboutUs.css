@@ -1,0 +1,35 @@
+/* About Us page styles */
+.aboutus-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 32px 24px;
+  background: #fffaf6;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(160,82,45,0.08);
+  color: #333;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+.aboutus-container h1 {
+  color: #a0522d;
+  font-size: 2.5rem;
+  margin-bottom: 18px;
+  text-align: center;
+}
+.aboutus-container h2 {
+  color: #a0522d;
+  margin-top: 28px;
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+.aboutus-container ul {
+  margin-left: 24px;
+  margin-bottom: 18px;
+}
+.aboutus-container li {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+.aboutus-container p {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+}

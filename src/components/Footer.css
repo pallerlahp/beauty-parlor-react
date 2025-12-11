@@ -1,0 +1,43 @@
+/* Footer styles for beauty parlor website */
+
+.footer {
+  background-color: #f8f8f8;
+  color: #333;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 1rem;
+  border-top: 1px solid #e0e0e0;
+  margin-top: 40px;
+}
+.footer a {
+  color: #a0522d;
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: 500;
+}
+.footer a:hover {
+  text-decoration: underline;
+  color: #ff7f70;
+}
+.footer-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 0;
+  margin: 16px 0 0 0;
+}
+.footer-links li {
+  display: inline;
+}
+.footer-links a {
+  color: #a0522d;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+.footer-links a:hover {
+  color: #ff7f70;
+  text-decoration: underline;
+}
